@@ -93,7 +93,7 @@ print 4 is 3.  (Prints out 'false')
 ## Loops
 The only kind of loops in Peanut Butter are `while` loops.
 ```
-let x be 10:
+let x be 10.
 while x greater than 0 or x is 0:  (Counts down from 10 to 0)
 	print x.
 ```
