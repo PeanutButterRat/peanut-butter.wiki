@@ -5,6 +5,7 @@ As with any programming language, let's start with a simple hello world example.
 ```
 print "Hello, World!"
 ```
+_Note: PBPL (Peanut Butter Programming Language) is case-insensitive for keywords. The only time case matters is for string literals._
 
 Then to compile and run the program, use `cpbpl` and `pbpl` respectively.
 ```sh
