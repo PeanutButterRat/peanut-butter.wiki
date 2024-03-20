@@ -43,3 +43,48 @@ let string be "Hello". (Can also use single quotes as in 'Hello')
 let integer be 123.
 let boolean be true.  (Or false) 
 ```
+Variables can change their type at any time as well.
+```
+let string be "I am a string".
+set string to 45.
+```
+
+## Conditionals
+To use an if statement, use the `if` and `otherwise` keywords.
+
+```
+let a be 4.
+if a:
+	print 'a is truthy'.
+otherwise:
+	print 'a is falsey'.
+```
+Note the indentation is _very_ significant. You must use tabs (which are superior to spaces) and the indentation for the `if` and `otherwise` must line up.
+
+Boolean expressions are evaluated based on the following rules:
+1. Booleans evaluate to true if they are true and false otherwise.
+2. Strings evaluate to true if they are not empty and false otherwise.
+3. Integers evaluate to true if they are not equal to 0 and false otherwise.
+
+_Basically, the same rules for C-like languages._
+
+If you want to chain conditionals together, you have to place the second statement in the `otherwise` block of the first one like so: 
+
+```
+let a be 4.
+if a is 3:
+	print 'a is 3'.
+otherwise:
+	if a is 4:
+		print 'a is 4'.
+	otherwise:
+		print 'You should not see this'.
+```
+Be careful of the indentation.
+
+To compare values, you can use `greater than`, `less than`, or `is` for equality.
+```
+print 4 greater than 3.  (Prints out 'true')
+print 3 less than 4.  (Prints out 'false')
+print 4 is 3.  (Prints out 'false')
+```
