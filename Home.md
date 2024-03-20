@@ -88,3 +88,26 @@ print 4 greater than 3.  (Prints out 'true')
 print 3 less than 4.  (Prints out 'false')
 print 4 is 3.  (Prints out 'false')
 ```
+
+## Loops
+The only kind of loops in Peanut Butter are `while` loops.
+```
+let x be 10:
+while x greater than 0 or x is 0:  (Counts down from 10 to 0)
+	print x.
+```
+To chain expressions together use `and` and `or`.
+
+## Math Operations
+Several math operations are supported in PBPL:
+1. `mod` for modulo or remainder division
+2. `over` for regular or integer division
+3. `plus` for addition
+4. `minus` for subtraction
+5. `times` for multiplication
+
+```
+print 'Hello, ' plus 'World!'. (Prints 'Hello, World!')
+print 5 times 3 mod 10 minus 2. (Prints 3)
+```
+Notice the order of operations are specified from left to right as you would read it in English. Essentially every operator has the same precedence and left-to-right associativity.
