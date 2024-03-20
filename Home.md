@@ -96,6 +96,7 @@ The only kind of loops in Peanut Butter are `while` loops.
 let x be 10.
 while x greater than -1:  (Counts down from 10 to 0)
 	print x.
+	set x to x minus 1.
 ```
 To chain expressions together use `and` and `or`.
 
