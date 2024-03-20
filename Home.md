@@ -14,3 +14,11 @@ pbpl hello_world.nut  # Notice the change in file extension.
 
 After compiling, the file extension changes from `.pb` to `.nut`. The `.nut` file is the compiled bytecode format for the Peanut Butter Virtual Machine, similar to how a `.class` file works in Java.
 
+
+## Comments
+To write a comment, use parentheses.
+```
+(This is a comment)
+(This is another comment)
+print "Hello, World!"  (This prints out "Hello, World!")
+```
