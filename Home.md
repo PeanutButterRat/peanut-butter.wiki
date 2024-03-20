@@ -22,3 +22,24 @@ To write a comment, use parentheses.
 (This is another comment)
 print "Hello, World!"  (This prints out "Hello, World!")
 ```
+
+
+## Variables
+To declare a variable, use the `let` keyword.
+```
+let a be 5.  (This assigns 5 to the variable 'a')
+```
+In declarations, you use `let` and `be` to create the variable and a period to finish off a statement. If you want to reassign a variable, use `set` and `to`.
+```
+set a to 7. (Changes a's value to 7)
+```
+
+
+## Data Types
+There are three different data types in Peanut Butter: `String`, `Boolean`, and `Integer`. (Floating point numbers are overrated anyways, right?)
+
+```
+let string be "Hello". (Can also use single quotes as in 'Hello')
+let integer be 123.
+let boolean be true.  (Or false) 
+```
